@@ -1,3 +1,4 @@
+Login validation feature
 Email validation added
 Remember me option added
 Main branch update
